@@ -1,0 +1,6 @@
+streamlit==1.31.0
+requests==2.32.3
+plotly==5.18.0
+pandas==2.2.0
+numpy==1.26.4
+pillow==10.4.0
